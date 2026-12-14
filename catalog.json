@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:48:06.392Z",
+  "generatedAt": "2026-12-14T21:17:22.102Z",
   "pillars": [
     {
       "id": "daw",
@@ -26,7 +26,7 @@
     {
       "id": "daw-orbit",
       "pillar": "daw",
-      "name": "DAW Orbit",
+      "name": "DAWOrbit",
       "summary": "Every song you started on one shelf, with replays and clips of your sessions.",
       "webUrl": null,
       "processName": "DAW Orbit.exe",
@@ -239,11 +239,11 @@
     }
   ],
   "launcher": {
-    "version": "0.1.7",
+    "version": "0.1.8",
     "file": {
-      "url": "https://github.com/crabo0om/CiGYL-Releases/releases/download/launcher-0.1.7/CiGYL-Launcher-Setup-Windows.zip",
-      "bytes": 121491568,
-      "sha256": "5b6cbb6d77269237a65265f87d183e17b132329eeb05517a965001c3781062be"
+      "url": "https://github.com/crabo0om/CiGYL-Releases/releases/download/launcher-0.1.8/CiGYL-Launcher-Setup-Windows.zip",
+      "bytes": 121491680,
+      "sha256": "51e3365ac492fc02f2c58d14f86e5326b985a66bb714426fd8cc21bd8fccbe71"
     }
   }
 }
