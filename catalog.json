@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:13:43.970Z",
+  "generatedAt": "2026-12-14T20:32:51.565Z",
   "pillars": [
     {
       "id": "daw",
@@ -38,6 +38,19 @@
         "setupProgram": "DAW-Orbit-Setup-Windows.exe"
       },
       "versions": [
+        {
+          "version": "0.2.1",
+          "preview": true,
+          "publishedAt": "2026-12-14T20:32:46.540Z",
+          "notes": "0.2.1 preview: a key in a curve lane follows the mouse for the whole drag again, not only its first step.",
+          "file": {
+            "url": "https://github.com/crabo0om/CiGYL-Releases/releases/download/daw-orbit-0.2.1/DAW-Orbit-Portable-Windows.zip",
+            "bytes": 118073149,
+            "sha256": "06afc2370592609952a20650c16fa16e56816e8961a02c3f269f0bbda5bef22c"
+          },
+          "launchFile": "DAW-Orbit-Portable-Windows.exe",
+          "setupFile": null
+        },
         {
           "version": "0.2.0",
           "preview": true,
