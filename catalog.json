@@ -1,0 +1,236 @@
+{
+  "generatedAt": "2026-12-14T19:39:48.669Z",
+  "pillars": [
+    {
+      "id": "daw",
+      "prefix": "DAW",
+      "tagline": "Music tools",
+      "isAvailable": true
+    },
+    {
+      "id": "game",
+      "prefix": "GAME",
+      "tagline": "Game tools",
+      "isAvailable": false,
+      "comingSoon": "Tools for making games."
+    },
+    {
+      "id": "cin",
+      "prefix": "CIN",
+      "tagline": "Movie tools",
+      "isAvailable": false,
+      "comingSoon": "Tools for film and video."
+    }
+  ],
+  "products": [
+    {
+      "id": "daw-orbit",
+      "pillar": "daw",
+      "name": "DAW Orbit",
+      "summary": "Every song you started on one shelf, with replays and clips of your sessions.",
+      "webUrl": null,
+      "processName": "DAW Orbit.exe",
+      "sharesSettings": true,
+      "isOneAtATime": true,
+      "setupInstall": {
+        "folder": "Programs/DAW Orbit",
+        "programFile": "DAW Orbit.exe",
+        "setupProgram": "DAW-Orbit-Setup-Windows.exe"
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "preview": true,
+          "publishedAt": "2026-12-14T19:33:26.653Z",
+          "notes": "0.2.0 preview: the new clip editor (scenes as places, takes and moments, cutting, song sync, key curves, media, transitions in the In and Out menus with From / Into). Runs beside 0.1.x and shares its settings.",
+          "file": {
+            "url": "https://github.com/crabo0om/CiGYL-Releases/releases/download/daw-orbit-0.2.0/DAW-Orbit-Portable-Windows.zip",
+            "bytes": 118076356,
+            "sha256": "4df1df2335b4c91b570b8d28f304e0525b86d7f85b9be06aa1d1a7477f7d3f60"
+          },
+          "launchFile": "DAW-Orbit-Portable-Windows.exe",
+          "setupFile": null
+        },
+        {
+          "version": "0.1.0",
+          "preview": false,
+          "publishedAt": "2026-12-14T19:33:20.803Z",
+          "notes": "0.1.0: the first version under the new numbering, the same as the former 0.39.2. Songshelf with replays of your sessions; the tray icon is an orange ring, and closing the window while Replay is on says once that DAW Orbit keeps running in the tray. Updates now come from GitHub.",
+          "file": {
+            "url": "https://github.com/crabo0om/CiGYL-Releases/releases/download/daw-orbit-0.1.0/DAW-Orbit-Portable-Windows.zip",
+            "bytes": 117998367,
+            "sha256": "82b7ce65d2386a917fd55213dfa9e2f39e9239081caeec9e2b22af5ea441dfa0"
+          },
+          "launchFile": "DAW-Orbit-Portable-Windows.exe",
+          "setupFile": {
+            "url": "https://github.com/crabo0om/CiGYL-Releases/releases/download/daw-orbit-0.1.0/DAW-Orbit-Setup-Windows.zip",
+            "bytes": 129264874,
+            "sha256": "6ffed78657447823957d53b528e7550c9b3feabf257ed74f6aea32674d920f48"
+          }
+        }
+      ],
+      "plugins": []
+    },
+    {
+      "id": "solar-eclipse",
+      "pillar": "daw",
+      "name": "Solar Eclipse",
+      "summary": "Music app with its own instruments and effects. The Windows version is in early testing.",
+      "webUrl": "https://solareclipse.cigyl.com/",
+      "processName": "SolarEclipse.exe",
+      "sharesSettings": false,
+      "isOneAtATime": false,
+      "versions": [],
+      "plugins": [
+        {
+          "id": "euclidia",
+          "name": "Euclidia",
+          "summary": "Rhythm generator, sends MIDI notes to other tracks",
+          "versions": [
+            {
+              "version": "0.2.1",
+              "file": {
+                "url": "https://solareclipse.cigyl.com/plugin-files/euclidia/versions/Euclidia-0.2.1-Windows.zip",
+                "bytes": 461335,
+                "sha256": "7b74bc9f7a585225b2640e58c1d566d77acccf30c119e48bb2c6cf52d78ccea3"
+              }
+            },
+            {
+              "version": "0.2.0",
+              "file": {
+                "url": "https://solareclipse.cigyl.com/plugin-files/euclidia/versions/Euclidia-0.2.0-Windows.zip",
+                "bytes": 459984,
+                "sha256": "42c24c04c77715cd926eb29d8ba0fa5448e62ecec4a2025abb8a87a10dfccfa4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "maya",
+          "name": "Maya",
+          "summary": "Percussion synth with a rhythm engine",
+          "versions": [
+            {
+              "version": "0.6.3",
+              "file": {
+                "url": "https://solareclipse.cigyl.com/plugin-files/maya/versions/Maya-0.6.3-Windows.zip",
+                "bytes": 610481,
+                "sha256": "bd4dac056d37beecc5eb865823a58265c0f2eb9738730acc6e8964b621c842c0"
+              }
+            },
+            {
+              "version": "0.6.2",
+              "file": {
+                "url": "https://solareclipse.cigyl.com/plugin-files/maya/versions/Maya-0.6.2-Windows.zip",
+                "bytes": 610248,
+                "sha256": "58803718c94813e79c9a726e63899a9d6f879e4004e06504e6b51bf158c052b3"
+              }
+            },
+            {
+              "version": "0.6.1",
+              "file": {
+                "url": "https://solareclipse.cigyl.com/plugin-files/maya/versions/Maya-0.6.1-Windows.zip",
+                "bytes": 608139,
+                "sha256": "34c35ebd545025df877ca5d5ab4f18d02857244f2764b977c3c6b767493b52bb"
+              }
+            },
+            {
+              "version": "0.6.0",
+              "file": {
+                "url": "https://solareclipse.cigyl.com/plugin-files/maya/versions/Maya-0.6.0-Windows.zip",
+                "bytes": 597914,
+                "sha256": "f7aacfad431e3a5201dc997311150d18dc09658cbfd5ea7f8f2c67a7176bae8f"
+              }
+            },
+            {
+              "version": "0.5.7",
+              "file": {
+                "url": "https://solareclipse.cigyl.com/plugin-files/maya/versions/Maya-0.5.7-Windows.zip",
+                "bytes": 583972,
+                "sha256": "8a9efc62a6fda80487ff82e140f02ecdbe7d9e2600c972a284a6f256c7158261"
+              }
+            }
+          ]
+        },
+        {
+          "id": "morphosis",
+          "name": "Morphosis",
+          "summary": "Morphs between up to eight sounds along a timeline",
+          "versions": [
+            {
+              "version": "0.2.2",
+              "file": {
+                "url": "https://solareclipse.cigyl.com/plugin-files/morphosis/versions/Morphosis-0.2.2-Windows.zip",
+                "bytes": 802064,
+                "sha256": "cc0603579f19f41280778cf4cddccebcae5f37aadfff91ce7215cb0ec7f21c6e"
+              }
+            },
+            {
+              "version": "0.2.1",
+              "file": {
+                "url": "https://solareclipse.cigyl.com/plugin-files/morphosis/versions/Morphosis-0.2.1-Windows.zip",
+                "bytes": 799602,
+                "sha256": "d0414f49b689c52fe0762503927ed2538fc091af451ed8e52b0f64517b0af892"
+              }
+            }
+          ]
+        },
+        {
+          "id": "stardust",
+          "name": "Stardust",
+          "summary": "Vocal chop sampler with sequence and grains",
+          "versions": [
+            {
+              "version": "0.2.1",
+              "file": {
+                "url": "https://solareclipse.cigyl.com/plugin-files/stardust/versions/Stardust-0.2.1-Windows.zip",
+                "bytes": 905686,
+                "sha256": "f72795c976f64dd5c8e59c9dc7d779410f0a9483e2d35e9caade9d904dfb7e5a"
+              }
+            },
+            {
+              "version": "0.2.0",
+              "file": {
+                "url": "https://solareclipse.cigyl.com/plugin-files/stardust/versions/Stardust-0.2.0-Windows.zip",
+                "bytes": 903692,
+                "sha256": "d74a42f08756784933679ebcf7bb3fadddd0cf1bded80eb91a2977270718e896"
+              }
+            },
+            {
+              "version": "0.1.9",
+              "file": {
+                "url": "https://solareclipse.cigyl.com/plugin-files/stardust/versions/Stardust-0.1.9-Windows.zip",
+                "bytes": 887807,
+                "sha256": "97d77e44c730b4fe24e2560c7ceeda4aaae90d90d991f934d5d0d67631a0934c"
+              }
+            },
+            {
+              "version": "0.1.8",
+              "file": {
+                "url": "https://solareclipse.cigyl.com/plugin-files/stardust/versions/Stardust-0.1.8-Windows.zip",
+                "bytes": 884166,
+                "sha256": "2397dab45396809c7259072ea0c5df2de2aafd093e93b74d9748518c94fff8bf"
+              }
+            },
+            {
+              "version": "0.1.5",
+              "file": {
+                "url": "https://solareclipse.cigyl.com/plugin-files/stardust/versions/Stardust-0.1.5-Windows.zip",
+                "bytes": 849576,
+                "sha256": "b6397e0d9b3574849d3102ca4c5404bc78a51adfc070de446ec80d42988e2975"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "launcher": {
+    "version": "0.1.3",
+    "file": {
+      "url": "https://github.com/crabo0om/CiGYL-Releases/releases/download/launcher-0.1.3/CiGYL-Launcher-Setup-Windows.zip",
+      "bytes": 121490772,
+      "sha256": "e8e8cbb8c3ece3a9d98f4c533c5965676134f3a44bc93cfcf2d1cc261f524325"
+    }
+  }
+}
