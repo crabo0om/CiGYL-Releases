@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:54:21.907Z",
+  "generatedAt": "2026-12-14T20:13:43.970Z",
   "pillars": [
     {
       "id": "daw",
@@ -16,7 +16,7 @@
     },
     {
       "id": "cin",
-      "prefix": "CIN",
+      "prefix": "CINE",
       "tagline": "Movie tools",
       "isAvailable": false,
       "comingSoon": "Tools for film and video."
