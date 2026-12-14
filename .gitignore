@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+# The setups and zips are attached to GitHub releases, never committed.
+*.exe
+*.zip
+*.blockmap
