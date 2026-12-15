@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:49:13.521Z",
+  "generatedAt": "2026-12-15T12:09:29.113Z",
   "pillars": [
     {
       "id": "daw",
@@ -44,6 +44,19 @@
         "setupProgram": "DAW-Orbit-Setup-Windows.exe"
       },
       "versions": [
+        {
+          "version": "0.2.2",
+          "preview": true,
+          "publishedAt": "2026-12-15T12:09:22.009Z",
+          "notes": "0.2.2 preview: the new DAWOrbit mark in the top bar, as program icon, tray icon and in the clip watermark; the visible name is DAWOrbit.",
+          "file": {
+            "url": "https://github.com/crabo0om/CiGYL-Releases/releases/download/daw-orbit-0.2.2/DAW-Orbit-Portable-Windows.zip",
+            "bytes": 118152372,
+            "sha256": "c41339a1597d0d8bf85bab5d88da93cc9f022cdad16c7da05a18d6b306792f73"
+          },
+          "launchFile": "DAW-Orbit-Portable-Windows.exe",
+          "setupFile": null
+        },
         {
           "version": "0.2.1",
           "preview": true,
