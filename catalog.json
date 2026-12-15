@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:29:46.290Z",
+  "generatedAt": "2026-12-15T11:49:13.521Z",
   "pillars": [
     {
       "id": "daw",
@@ -245,11 +245,11 @@
     }
   ],
   "launcher": {
-    "version": "0.1.9",
+    "version": "0.1.10",
     "file": {
-      "url": "https://github.com/crabo0om/CiGYL-Releases/releases/download/launcher-0.1.9/CiGYL-Launcher-Setup-Windows.zip",
-      "bytes": 121425136,
-      "sha256": "ff3aa89f516b696b94d5b13b39fbef57a32ff2f1ef4318149307499a5d3c77a2"
+      "url": "https://github.com/crabo0om/CiGYL-Releases/releases/download/launcher-0.1.10/CiGYL-Launcher-Setup-Windows.zip",
+      "bytes": 121425429,
+      "sha256": "713b136f04732f73e28bbc5dc71ac0dae4295153d113558bf4e71ce57cdc8361"
     }
   }
 }
