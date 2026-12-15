@@ -1,15 +1,19 @@
 {
-  "generatedAt": "2026-12-14T21:17:22.102Z",
+  "generatedAt": "2026-12-15T11:29:46.290Z",
   "pillars": [
     {
       "id": "daw",
       "prefix": "DAW",
+      "category": "MusicTools",
+      "orbitProductId": "daw-orbit",
       "tagline": "Music tools",
       "isAvailable": true
     },
     {
       "id": "game",
       "prefix": "GAME",
+      "category": "GameTools",
+      "orbitProductId": null,
       "tagline": "Game tools",
       "isAvailable": false,
       "comingSoon": "Tools for making games."
@@ -17,6 +21,8 @@
     {
       "id": "cin",
       "prefix": "CINE",
+      "category": "MovieTools",
+      "orbitProductId": null,
       "tagline": "Movie tools",
       "isAvailable": false,
       "comingSoon": "Tools for film and video."
@@ -239,11 +245,11 @@
     }
   ],
   "launcher": {
-    "version": "0.1.8",
+    "version": "0.1.9",
     "file": {
-      "url": "https://github.com/crabo0om/CiGYL-Releases/releases/download/launcher-0.1.8/CiGYL-Launcher-Setup-Windows.zip",
-      "bytes": 121491680,
-      "sha256": "51e3365ac492fc02f2c58d14f86e5326b985a66bb714426fd8cc21bd8fccbe71"
+      "url": "https://github.com/crabo0om/CiGYL-Releases/releases/download/launcher-0.1.9/CiGYL-Launcher-Setup-Windows.zip",
+      "bytes": 121425136,
+      "sha256": "ff3aa89f516b696b94d5b13b39fbef57a32ff2f1ef4318149307499a5d3c77a2"
     }
   }
 }
